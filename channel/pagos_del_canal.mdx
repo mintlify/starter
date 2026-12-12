@@ -1,0 +1,153 @@
+---
+title: Pagos del canal
+description: Guía de uso de «Pagos del canal» — cómo hacer que los pagos que informa una OTA conectada por Channex (por ejemplo WeSpeak) queden registrados solos en la reserva; qué hay que configurar, qué muestra «Quién cobra» en la reserva (Apex y PMS), qué pasa con el saldo a favor, cuándo no se registra el pago y qué avisos quedan si la OTA cancela o modifica la reserva.
+lang: es
+---
+
+<div style={{borderRadius:'20px',overflow:'hidden',border:'1px solid #e2e8f0',background:'#fff',boxShadow:'0 20px 60px rgba(15,23,42,.12)',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif',margin:'0 0 24px'}}>
+  <div style={{background:'linear-gradient(135deg,#064e3b,#047857 55%,#10b981)',color:'#fff',padding:'46px 40px'}}>
+    <div style={{fontSize:'12px',letterSpacing:'.18em',textTransform:'uppercase',color:'#a7f3d0',fontWeight:700}}>Mithras · Guía de uso</div>
+    <div style={{fontSize:'42px',lineHeight:1.08,fontWeight:800,margin:'12px 0 8px'}}>Pagos del canal</div>
+    <div style={{fontSize:'16px',color:'#d1fae5',maxWidth:'600px'}}>Cuando una OTA conectada por Channex informa que el huésped ya pagó, el pago queda registrado solo en la reserva. Sin cargarlo a mano y sin riesgo de cobrarle dos veces al huésped en el check-in.</div>
+    <div style={{display:'flex',flexWrap:'wrap',gap:'8px',marginTop:'24px'}}>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#d1fae5'}}>Pago automático · NUEVO</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#d1fae5'}}>Quién cobra · NUEVO</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#d1fae5'}}>Saldo a favor</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#d1fae5'}}>Apex y PMS</span>
+      <span style={{fontSize:'11px',fontWeight:700,padding:'4px 10px',borderRadius:'999px',background:'rgba(255,255,255,.1)',border:'1px solid rgba(255,255,255,.2)',color:'#d1fae5'}}>Channex</span>
+    </div>
+  </div>
+  <div style={{padding:'20px 40px',color:'#64748b',fontSize:'12.5px'}}>Guía de uso · <b style={{color:'#0f172a'}}>Diciembre 2026</b></div>
+</div>
+
+## Contenido
+
+1. Qué hace
+2. Antes de empezar
+3. Configurar «Pagos del canal»
+4. Qué pasa cuando entra una reserva pagada
+5. «Quién cobra» en la reserva
+6. Cuándo no se registra el pago
+7. Si la OTA modifica o cancela la reserva
+8. Preguntas frecuentes
+
+---
+
+## 1. Qué hace
+
+Algunas OTAs conectadas por Channex cobran la reserva online con la pasarela del hotel y le informan a Pxsol cuánto pagó el huésped. El caso de hoy es **WeSpeak**, que cobra con Wompi.
+
+Hasta ahora esas reservas entraban **sin el pago**: figuraban impagas y el hotel tenía que leer la nota y cargar el pago a mano. Con **Pagos del canal**, el pago se registra solo, en el medio de pago que elijas, apenas entra la reserva.
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué se registra</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Detalle</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Cada pago que informa el canal</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Total o parcial. Si es parcial, la reserva queda con el resto pendiente de pagar.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Dónde</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>En la pestaña Pagos de la reserva, con el medio de pago configurado y en su cuenta recaudadora.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Una sola vez</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Aunque la OTA vuelva a mandar la reserva (por una modificación, por ejemplo), cada pago se registra una única vez.</td></tr>
+  </tbody>
+</table>
+
+<div style={{border:'1px solid #bfdbfe',background:'#eff6ff',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#1e3a8a',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>No cambia nada para Booking, Expedia, Airbnb ni Despegar.</b> Esas OTAs no informan pagos del huésped: cuando cobran ellas, le liquidan al hotel después. En sus reservas no se registra ningún pago; solo vas a ver quién cobra (sección 5).</div>
+
+---
+
+## 2. Antes de empezar
+
+El pago se registra con un **medio de pago que tenga cuenta recaudadora**, porque el dinero tiene que quedar en una cuenta. Si todavía no lo tenés:
+
+1. Entrá a **Medios de pago**.
+2. Creá o editá el medio con el que cobra la OTA (por ejemplo, *Wompi*).
+3. Asignale la **cuenta recaudadora** donde entra ese dinero.
+
+<div style={{border:'1px solid #fde68a',background:'#fffbeb',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#78350f',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>La moneda importa.</b> La cuenta recaudadora tiene que estar en la misma moneda en que cobra la OTA y en la de la reserva. Si no coinciden, el pago no se registra (sección 6).</div>
+
+---
+
+## 3. Configurar «Pagos del canal»
+
+Se configura una vez por OTA, en Apex:
+
+1. Entrá a **Canales de venta**.
+2. Abrí la OTA conectada por Channex (por ejemplo, **WeSpeak**) y andá a la pestaña **Configuración**.
+3. Abajo de todo está la sección **Pagos del canal**. En **Registrar los pagos en**, elegí el medio de pago.
+4. Se guarda al elegirlo: aparece el aviso **Guardado**.
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Si ves</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué significa</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>No registrar los pagos</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Es la opción por defecto: los pagos del canal no se registran, como hasta ahora.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Ningún medio de pago tiene una cuenta recaudadora</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Falta el paso de la sección 2: solo se ofrecen los medios con cuenta recaudadora.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>El medio elegido ya no tiene una cuenta recaudadora activa</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Se archivó la cuenta o se borró el medio. Los pagos no se registran hasta que elijas otro.</td></tr>
+  </tbody>
+</table>
+
+---
+
+## 4. Qué pasa cuando entra una reserva pagada
+
+Apenas la reserva entra desde Channex:
+
+1. En la pestaña **Pagos** aparece el pago, con el medio configurado. En la descripción queda el canal y la fecha en que lo cobró.
+2. **Pendiente de pagar** baja: queda en cero si el huésped pagó todo, o con el resto si pagó una parte.
+3. **Quién cobra** dice **Pagada vía** y el nombre del canal (por ejemplo, *Pagada vía WeSpeak*).
+
+<div style={{border:'1px solid #bbf7d0',background:'#f0fdf4',borderRadius:'10px',padding:'12px 16px',margin:'14px 0',fontSize:'13px',color:'#14532d',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}><b>Saldo a favor del huésped.</b> Si lo que informó el canal supera el total de la reserva, el pago se registra igual. En Apex, <b>Pendiente de pagar</b> se ve en verde, con un <b>?</b> que explica que el huésped tiene saldo a favor.</div>
+
+---
+
+## 5. «Quién cobra» en la reserva
+
+Todas las reservas que entran por Channex muestran, debajo de **Pendiente de pagar**, una fila **Quién cobra**. Está en el recuadro de pago de la reserva, en Apex y en el PMS, con un **?** que lo explica.
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Dice</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué significa</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué hace el hotel</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Pagada vía WeSpeak</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El canal informó que el huésped ya pagó.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Con «Pagos del canal» configurado, nada: el pago ya está registrado. Solo se cobra el saldo, si queda.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Cobra Expedia</b> (o la OTA que sea)</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>El huésped le pagó a la OTA, que le liquida al hotel después. No es un pago de la reserva.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>No cobrarle al huésped. La liquidación de la OTA se registra como siempre.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Cobra el hotel</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>La OTA no informó ningún pago.</td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Cobrarle al huésped como siempre.</td></tr>
+  </tbody>
+</table>
+
+---
+
+## 6. Cuándo no se registra el pago
+
+Si el pago no se puede registrar, la reserva entra igual. En el **historial de la reserva** queda un aviso que dice cuánto informó el canal, cuándo lo cobró y por qué no se registró, para que lo cargues a mano. Los motivos son:
+
+- **La moneda no coincide** con la de la cuenta recaudadora o con la de la reserva.
+- **El canal no tiene un medio** en «Pagos del canal», o el medio ya no tiene una cuenta recaudadora activa.
+
+---
+
+## 7. Si la OTA modifica o cancela la reserva
+
+Los pagos registrados **nunca se anulan solos**: anular o devolver un pago es una decisión del hotel. Lo que sí pasa es que queda un aviso en el historial de la reserva:
+
+<table style={{width:'100%',borderCollapse:'collapse',margin:'10px 0',fontSize:'12.5px',fontFamily:'-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif'}}>
+  <tbody>
+    <tr><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Si la OTA</th><th style={{textAlign:'left',padding:'7px 9px',borderBottom:'1px solid #e2e8f0',background:'#f8fafc',fontSize:'11px',textTransform:'uppercase',letterSpacing:'.04em',color:'#64748b'}}>Qué queda</th></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Cancela la reserva</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Un aviso con el pago registrado: revisá si corresponde anularlo o devolverlo.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Modifica la reserva y deja de informar un pago</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Un aviso con ese pago: revisalo y anulalo si corresponde.</td></tr>
+    <tr><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}><b>Modifica la reserva y suma un pago</b></td><td style={{padding:'7px 9px',borderBottom:'1px solid #e2e8f0',verticalAlign:'top'}}>Se registra solo el pago nuevo; los que ya estaban no se repiten.</td></tr>
+  </tbody>
+</table>
+
+---
+
+## 8. Preguntas frecuentes
+
+**¿Tengo que cargar el pago a mano en una reserva «Pagada vía WeSpeak»?**
+No. Si «Pagos del canal» está configurado, el pago ya está en la pestaña Pagos. Si además lo cargás a mano, queda duplicado.
+
+**¿Qué pasa con las reservas que entraron antes de configurarlo?**
+No se registran solas. Si necesitás pasarlas, pedíselo a Soporte.
+
+**¿Con qué fecha queda el pago?**
+Con la fecha en que entró la reserva. La fecha en que el canal cobró queda en la descripción del pago.
+
+**¿Sirve para Booking o Expedia?**
+Hoy no: esas OTAs no informan pagos del huésped. Si alguna empieza a hacerlo, alcanza con configurar «Pagos del canal» en esa OTA, sin desarrollo.
+
+**¿Qué pasa con las reservas que cobra la OTA (Expedia Collect, Airbnb, Despegar)?**
+Se ven con «Cobra» y el nombre de la OTA, pero no se registra ningún pago ni deuda: la liquidación de la OTA se sigue registrando como siempre.
