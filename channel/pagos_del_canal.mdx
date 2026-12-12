@@ -35,7 +35,7 @@ lang: es
 
 ## 1. Qué hace
 
-Algunas OTAs conectadas por Channex cobran la reserva online con la pasarela del hotel y le informan a Pxsol cuánto pagó el huésped. El caso de hoy es **WeSpeak**, que cobra con Wompi.
+Algunas OTAs conectadas por Channex cobran la reserva online con la pasarela del hotel y le informan a Pxsol cuánto pagó el huésped. Hoy la única es **WeSpeak**, que cobra con Wompi.
 
 Hasta ahora esas reservas entraban **sin el pago**: figuraban impagas y el hotel tenía que leer la nota y cargar el pago a mano. Con **Pagos del canal**, el pago se registra solo, en el medio de pago que elijas, apenas entra la reserva.
 
@@ -66,10 +66,10 @@ El pago se registra con un **medio de pago que tenga cuenta recaudadora**, porqu
 
 ## 3. Configurar «Pagos del canal»
 
-Se configura una vez por OTA, en Apex:
+Se configura una vez por OTA, en Apex. La sección aparece solo en las OTAs que informan pagos: hoy, **WeSpeak**. En Booking, Expedia y las demás no se muestra, porque no hay pagos que registrar.
 
 1. Entrá a **Canales de venta**.
-2. Abrí la OTA conectada por Channex (por ejemplo, **WeSpeak**) y andá a la pestaña **Configuración**.
+2. Abrí **WeSpeak** y andá a la pestaña **Configuración**.
 3. Abajo de todo está la sección **Pagos del canal**. En **Registrar los pagos en**, elegí el medio de pago.
 4. Se guarda al elegirlo: aparece el aviso **Guardado**.
 
@@ -147,7 +147,7 @@ No se registran solas. Si necesitás pasarlas, pedíselo a Soporte.
 Con la fecha en que entró la reserva. La fecha en que el canal cobró queda en la descripción del pago.
 
 **¿Sirve para Booking o Expedia?**
-Hoy no: esas OTAs no informan pagos del huésped. Si alguna empieza a hacerlo, alcanza con configurar «Pagos del canal» en esa OTA, sin desarrollo.
+Hoy no: esas OTAs no informan pagos del huésped, y por eso la sección no aparece en su Configuración. Si alguna empieza a hacerlo, el equipo de Channel la habilita para esa OTA y alcanza con configurarla.
 
 **¿Qué pasa con las reservas que cobra la OTA (Expedia Collect, Airbnb, Despegar)?**
 Se ven con «Cobra» y el nombre de la OTA, pero no se registra ningún pago ni deuda: la liquidación de la OTA se sigue registrando como siempre.
