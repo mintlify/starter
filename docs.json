@@ -709,7 +709,6 @@
             "pages": [
               "integraciones/payway_comportamiento_y_visualizacion_en_la_reserva",
               "integraciones/como_obtener_la_api_key_y_permisos_necesarios_para_configurar_stripe",
-              "integraciones/payway_preguntas_frecuentes",
               "integraciones/integracion_con_la_rm_tool_de_bens",
               "integraciones/payway_gestion_de_credenciales_de_pasarelas_de_pago",
               "integraciones/payway_comportamiento_en_el_motor_de_reservas_checkout",
