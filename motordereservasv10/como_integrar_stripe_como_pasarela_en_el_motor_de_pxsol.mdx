@@ -81,60 +81,14 @@ Para comenzar con la integración, es necesario instalar el complemento desde el
   </Step>
 </Steps>
 
-## Creación del Medio de Pago
+## Creación del medio de pago en 1 clic
 
-Con la credencial de Stripe Pasarela ya configurada, el siguiente paso es crear el medio de pago que los clientes utilizarán para realizar sus transacciones.
+Al guardar la credencial de Stripe Pasarela, queda validada y se abre la ventana **¡Felicitaciones! Ya puedes cobrar con Stripe**. Presione **Crear medio de pago activo** para crearlo con la configuración recomendada.
 
-<Steps>
-  <Step title="Buscar la sección de Medios de Pago">
-    Diríjase nuevamente a la barra de búsqueda principal del sistema. Ingrese "Medios de pago" y seleccione la opción correspondiente para acceder a la configuración de los métodos de pago disponibles.
+<Frame>
+  <img src="https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/197698098185c5a27fca6e6bffe2a37050a38085faf.png" alt="Ventana ¡Felicitaciones! Ya puedes cobrar con Stripe, con el botón Crear medio de pago activo" />
+</Frame>
 
-    <Frame>
-      <img src="https://files-public-web.s3-us-west-2.amazonaws.com/1978/video_screenshots/2026/10/06/screenshot_1791298866_8_6ac50d324a6c2.jpg" alt="Barra de búsqueda del sistema con 'Medios de pago' escrito, mostrando resultados de búsqueda relevantes." />
-    </Frame>
-  </Step>
+Aparece **¡Listo! Stripe Pasarela ya está activo**. Seleccione **Revisar** para comprobar que la configuración sea la que necesita.
 
-  <Step title="Crear un nuevo medio de pago tipo 'Pasarela'">
-    En la pantalla de **"Medios de pago"**, haga clic en el botón **"Crear"**. Se mostrarán diferentes tipos de medios de pago. Seleccione la opción **"Pasarela"** para configurar un método que procese transacciones a través de un proveedor externo.
-
-    <Frame>
-      <img src="https://files-public-web.s3-us-west-2.amazonaws.com/1978/video_screenshots/2026/10/06/screenshot_1791298866_9_6ac50d329b748.jpg" alt="Pantalla de creación de medios de pago, con la opción 'Pasarela' seleccionada." />
-    </Frame>
-  </Step>
-
-  <Step title="Elegir 'Stripe Pasarela'">
-    Se abrirá una ventana emergente preguntando qué pasarela utilizar. Seleccione la opción **"Stripe Pasarela"**, que ahora está disponible gracias a la integración realizada en los pasos anteriores.
-
-    <Frame>
-      <img src="https://files-public-web.s3-us-west-2.amazonaws.com/1978/video_screenshots/2026/10/06/screenshot_1791298867_10_6ac50d331d0bc.jpg" alt="Ventana emergente para seleccionar la pasarela de pagos, con 'Stripe Pasarela' destacada como opción." />
-    </Frame>
-  </Step>
-
-  <Step title="Nombrar el medio de pago">
-    Inicie la configuración del nuevo medio de pago. En el primer paso, asigne un nombre que será visible para los clientes en el motor de reservas, como "Stripe". Haga clic en **"Continuar"** para avanzar.
-
-    <Frame>
-      <img src="https://files-public-web.s3-us-west-2.amazonaws.com/1978/video_screenshots/2026/10/06/screenshot_1791298867_11_6ac50d33a72e2.jpg" alt="Primer paso del asistente de configuración del medio de pago, ingresando 'Stripe' como nombre." />
-    </Frame>
-  </Step>
-
-  <Step title="Asociar la credencial de pagos">
-    En el segundo paso de la configuración, el sistema le pedirá que especifique la credencial a utilizar. En el campo "¿Con qué credencial se cobra?", seleccione la credencial que creó anteriormente (en este caso, "Pruebas").
-
-    <Frame>
-      <img src="https://files-public-web.s3-us-west-2.amazonaws.com/1978/video_screenshots/2026/10/06/screenshot_1791298867_12_6ac50d33e6c65.jpg" alt="Segundo paso del asistente de configuración del medio de pago, seleccionando la credencial 'Pruebas'." />
-    </Frame>
-  </Step>
-
-  <Step title="Completar la configuración y crear el medio de pago">
-    Continúe a través de los pasos restantes del asistente de configuración, donde podrá definir políticas, comisiones y plantillas de correo electrónico asociadas a este medio de pago. Una vez revisada toda la configuración, haga clic en el botón **"Crear"** para finalizar el proceso.
-
-    <Frame>
-      <img src="https://files-public-web.s3-us-west-2.amazonaws.com/1978/video_screenshots/2026/10/06/screenshot_1791298868_13_6ac50d3433d50.jpg" alt="Resumen de la configuración del medio de pago, mostrando las opciones antes de la creación final." />
-    </Frame>
-
-    <Check>
-      El medio de pago quedará activo y listo para ser utilizado en el motor de reservas y en el sistema de gestión.
-    </Check>
-  </Step>
-</Steps>
+Si prefiere definir cada opción, seleccione **Prefiero configurarlo yo** y siga [esta guía](/configuracioninicial/como_configurar_un_medio_de_pago_con_pasarela). Si cerró la ventana con **Ahora no**, puede volver a abrirla desde **Sin medio de pago · Crear en 1 clic**, debajo del nombre de la credencial.
