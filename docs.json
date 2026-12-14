@@ -710,7 +710,6 @@
               "integraciones/payway_comportamiento_y_visualizacion_en_la_reserva",
               "integraciones/como_obtener_la_api_key_y_permisos_necesarios_para_configurar_stripe",
               "integraciones/integracion_con_la_rm_tool_de_bens",
-              "integraciones/payway_comportamiento_en_el_motor_de_reservas_checkout",
               "integraciones/turbosuite",
               "integraciones/como_realizar_la_integracion_con_payway",
               "integraciones/integraciones_con_pasarelas_y_procesadores_de_pago_ejemplos_de_plantillas_de_correo_sugeridas_para_la_configuracion_del_medio_de_pago",
