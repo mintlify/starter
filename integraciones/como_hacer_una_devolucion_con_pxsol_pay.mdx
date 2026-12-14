@@ -1,0 +1,102 @@
+---
+title: "¿Cómo hacer una devolución con PXSOL Pay?"
+description: "Devuelve al huésped el total o una parte de un pago cobrado por Pxsol, desde la reserva o desde PXSOL Pay. Los pasos son los mismos para Payway, Mercado Pago, Stripe, Webpay, PayPal, Wompi e Izipay."
+---
+
+<Note>
+  Esta guía sirve para los pagos que se cobraron por Pxsol con cualquier procesador. El dinero vuelve al mismo medio con el que pagó el huésped, y la devolución queda registrada sola en la reserva.
+</Note>
+
+**Antes de empezar**
+
+* Necesitas tu **PIN** de 4 dígitos. Si no lo tienes, mira [cómo generar un PIN para un usuario](/configuración_inicial/como_generar_un_pin_para_un_usuario).
+* Tu usuario debe tener permiso para gestionar pagos.
+* El pago no puede estar firmado ni anulado. En esos casos la opción de devolver no aparece.
+
+**1. Haz la devolución desde la reserva**
+
+<Tabs>
+  <Tab title="Nuevo Pxsol">
+    Desde aquí se devuelve **todo lo que queda del pago**. Para devolver solo una parte, ve al paso 2.
+
+    1. Abre la reserva e ingresa a la pestaña **Pagos**.
+    2. En la línea del pago, presiona los tres puntos y elige **Efectuar devolución**.
+
+    ![Pestaña Pagos de la reserva en el nuevo Pxsol, con el menú del pago abierto y la opción Efectuar devolución resaltada](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/26958849465de93dd2bfbfed791e13f53b7e9c16360.png)
+
+    3. Ingresa tu PIN y presiona **Efectuar devolución**.
+
+    ![Ventana que pide el PIN, con el botón Efectuar devolución resaltado](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/71890265283cd02e0f8315b595d71b5e8ba5844fa9.png)
+
+    Vas a ver el aviso **Devolución registrada** y una línea nueva con el monto en la columna **Egresos**.
+
+    ![Pestaña Pagos con el pago original y la devolución en la columna Egresos](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/25161592862404d61411e9f20c98a70e369599207c0.png)
+  </Tab>
+  <Tab title="Versión anterior">
+    1. Abre la reserva e ingresa a la pestaña **Pagos**.
+    2. En la línea del pago, presiona el botón rojo **Devolver**. También puedes usar **Acciones** > **Efectuar Devolución**.
+
+    ![Pestaña Pagos de la reserva en la versión anterior, con el botón Devolver resaltado](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/16175309706b0ad9e38bd9e1746ee4bd493a092266d.png)
+
+    3. Escribe el motivo y elige el tipo de devolución: **Total** o **Parcial**. Si es parcial, ingresa el **Monto a devolver**.
+    4. Ingresa tu PIN y presiona **Devolver**.
+
+    ![Ventana Efectuar devolución con una devolución parcial completa y el botón Devolver resaltado](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/28756106176b8d28a3d94bbfd2a361354841c451efb.png)
+
+    Vas a ver la devolución debajo del pago, con su motivo y cuánto queda disponible para devolver.
+
+    ![Pestaña Pagos con la devolución registrada debajo del pago](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/17972566370194302929580cc33bdceb7f0e2840db2.png)
+  </Tab>
+</Tabs>
+
+**2. Devuelve solo una parte**
+
+Si usas el nuevo Pxsol, las devoluciones parciales se hacen desde **PXSOL Pay**:
+
+1. En el menú lateral, ingresa a **PXSOL Pay** > **Pagos** y abre el pago.
+2. Presiona **Devolver**.
+
+![Detalle de un pago en PXSOL Pay, con el botón Devolver resaltado](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/539176991466ef75b350010a84adcce36701832dd5.png)
+
+3. Elige **Parcial** e ingresa el monto, el motivo y tu PIN.
+4. Presiona el botón **Devolver**, que muestra el monto que vas a devolver.
+
+![Formulario Devolver este pago completo con una devolución parcial y el botón Devolver resaltado](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/71890265561f48f721dbfa1b42f39bde53ec61fa7f.png)
+
+Puedes hacer más de una devolución parcial sobre el mismo pago, hasta completar el total.
+
+<Tip>
+  Si no ves **PXSOL Pay** en el menú, presiona **Versión anterior** en la barra de arriba y sigue los pasos de esa pestaña en el punto 1.
+</Tip>
+
+**3. Ten en cuenta tu procesador**
+
+| Procesador       | Devolución      | Qué debes saber                                                                                                                                                                              |
+| ---------------- | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Payway**       | Total o parcial | En una parcial, devuelve al menos ARS 50 y deja al menos ARS 50 sin devolver.                                                                                                                |
+| **Mercado Pago** | Total o parcial | Con Point, Mercado Pago puede rechazar una devolución parcial. Si el cobro con Point se confirmó a mano, devuélvelo desde tu cuenta de Mercado Pago.                                                                                                        |
+| **Stripe**       | Total o parcial | Sin condiciones especiales.                                                                                                                                                                  |
+| **PayPal**       | Total o parcial | Sin condiciones especiales.                                                                                                                                                                  |
+| **Webpay**       | Total o parcial | Usa montos en pesos chilenos, sin decimales. Si el huésped pagó con débito o prepago, haz la devolución apenas la necesites: pasadas unas 3 horas, Transbank puede rechazarla.                 |
+| **Wompi**        | Solo total      | En la pasarela de Wompi se devuelven los pagos con tarjeta. Los pagos con PSE o Nequi se gestionan con Wompi.                                                                                |
+| **Izipay**       | Total o parcial | La devolución puede quedar pendiente hasta que Izipay la confirme.                                                                                                                           |
+
+<Info>
+  La acreditación puede demorar algunos días hábiles. El plazo depende del banco o del medio de pago del huésped, no de Pxsol.
+</Info>
+
+**4. No confundas devolver con anular**
+
+* **Efectuar devolución** le devuelve el dinero al huésped.
+* **Anular** quita el registro del pago en la reserva, pero no devuelve dinero. No lo uses para devolver un pago que se cobró por Pxsol.
+* **Registrar Devolución** solo anota una salida de dinero, por ejemplo si devolviste en efectivo. Mira [cómo registrar la devolución de un pago](/pms/pagos__como_hacer_una_devolucion_de_un_pago).
+
+**Si no puedes hacer la devolución**
+
+* **No aparece la opción:** revisa que el pago no esté firmado, anulado o ya devuelto por completo. Si el pago se registró a mano, devuélvelo por fuera de Pxsol.
+* **"Su usuario no puede firmar devoluciones":** pide a un administrador que le dé a tu usuario el permiso de pagos.
+* **El procesador la rechaza:** haz la devolución desde el sitio de tu procesador. Después, en la pestaña **Pagos** de la reserva, presiona **Sincronizar pagos** para que quede registrada. Si cobraste con Webpay o con Mercado Pago QR o Point, regístrala con **Registrar Devolución**.
+
+<Warning>
+  Antes de volver a intentar, revisa en la pestaña **Pagos** si la devolución ya figura. Así evitas devolver el dinero dos veces.
+</Warning>
