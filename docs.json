@@ -746,7 +746,8 @@
               "integraciones/como_integrar_mercado_pago_qr_oauth",
               "integraciones/como_elijo_cuando_se_cobra_cada_politica_en_cobros_automaticos",
               "integraciones/integracion_con_flexxus",
-              "integraciones/formulario_de_transbank_para_certificacion"
+              "integraciones/formulario_de_transbank_para_certificacion",
+              "integraciones/como_hacer_una_devolucion_con_pxsol_pay"
             ]
           },
           {
