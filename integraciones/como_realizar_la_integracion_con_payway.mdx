@@ -1,103 +1,100 @@
 ---
-title: "¿Cómo realizar la integración con Payway?"
-description: "En esta guía se detallan los pasos para integrar Payway al motor de Pxsol, con los requisitos esenciales, pasos básicos de configuración y funcionamiento de los cobros dentro del motor de reservas."
+title: "¿Cómo integrar Payway como procesador de pago? - Argentina"
+description: "Consigue tus credenciales de Payway, cárgalas en Pxsol y crea el medio de pago en 1 clic para cobrar con tarjeta en tu motor de reservas, desde la reserva y con links de pago."
 ---
 
+<Note>
+  Esta integración está disponible para establecimientos ubicados en Argentina. Puedes cobrar en el motor de reservas, desde **Cobrar reserva** y con links de pago. Tiene un costo de 0,5 % más impuestos por cada transacción completada, aparte de la comisión de Payway.
+</Note>
+
+Para conectar tu cuenta necesitas tres datos que te entrega Payway: **Site ID**, **API Key Pública** y **API Key Privada**.
+
+**1. Consigue tus credenciales en Payway**
+
+Tu establecimiento debe estar habilitado en Payway para vender por internet (**Ventas Online**):
+
+- **Si todavía no eres cliente de Payway:** regístrate en [Mi Payway](https://mi.payway.com.ar/ms/ui-login/onboarding/) y elige la opción de venta online.
+- **Si ya eres cliente:** confirma con Payway que tu establecimiento esté habilitado para venta online. Atención a comercios: 0810 222 4440.
+
+Después, [crea tu cuenta de Ventas Online](https://ventasonline.payway.com.ar/onboarding/) con el CUIT de tu hotel. Los tres datos figuran en el correo **Datos de Producción** que envía Payway.
+
+![Correo de Payway con la API Key Pública, la API Key Privada y el ID site](https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/undefined-Nov-18-2025-04-35-39-1276-PM.png)
+
+Si no recibiste el correo, ingresa al [portal de Ventas Online](https://ventasonline.payway.com.ar/portal/login), ve a **Configuración** > **Mis ApiKeys** y copia los datos de **Credenciales de Producción**. También puedes pedírselos a Payway.
+
+![Portal de Ventas Online de Payway, con las Credenciales de Producción y las Credenciales de Prueba](https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/undefined-Nov-18-2025-04-35-39-4038-PM.png)
+
+<Warning>
+  Usa siempre las **Credenciales de Producción**. Las de Prueba no sirven para cobrar. Cárgalas directamente en Pxsol y no las compartas por correo.
+</Warning>
+
+**2. Instala Payway**
+
+Desde el buscador, ingresa a **Integraciones**. Busca **Payway** y presiona **Instalar**. Revisa el costo, marca **Acepto los términos y condiciones del contrato** y presiona **Sí, instalar**.
+
+![Tarjeta de Payway en Integraciones, con el botón Instalar resaltado](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/25161560298990c52b15cfec867af822f7533eb67c2.png)
+
+**3. Carga la credencial**
+
+Presiona **Añadir credencial** y completa los datos:
+
+| Campo                    | Qué ingresar                                                                                         |
+| ------------------------ | ---------------------------------------------------------------------------------------------------- |
+| **Punto de venta**       | El punto de venta que va a cobrar con esta cuenta de Payway.                                         |
+| **Nombre de credencial** | Un nombre para reconocerla después, por ejemplo "Payway - Recepción".                                |
+| **API Key Pública**      | La que figura en el correo o en **Mis ApiKeys**.                                                     |
+| **API Key Privada**      | La que figura en el correo o en **Mis ApiKeys**. Revisa que no esté intercambiada con la pública.    |
+| **Site ID**              | El número que figura como "ID site" en el correo y como "Site id" en **Mis ApiKeys**. Solo números.  |
+
+Presiona **Añadir** para guardarla.
+
+![Formulario de la credencial de Payway completo con datos de ejemplo y el botón Añadir resaltado](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/71890172362d05a36901f0cb5412a7863651ed558f.png)
+
+**4. Valida la credencial**
+
+En la credencial, presiona **Acciones** > **Validar credencial** y completa los datos de una tarjeta real. Se cobra un importe pequeño para comprobar la conexión y se devuelve de forma automática e inmediata.
+
+![Menú Acciones de la credencial, con la opción Validar credencial resaltada](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/19769797410e6d2ab1894ee3477c83fb7619c4b58c9.png)
+
+<Warning>
+  Si la validación falla, comprueba que las dos API Key y el Site ID sean los de producción y que correspondan al mismo sitio. Si los datos están bien, pide a Payway que confirme que tu sitio está habilitado para cobrar en producción y vuelve a validar. Si el problema sigue, escríbenos a equipo@pxsol.com.
+</Warning>
+
+**5. Crea el medio de pago en 1 clic**
+
+Cuando la credencial queda validada, se abre la ventana **¡Felicitaciones! Ya puedes cobrar con Payway**. Presiona **Crear medio de pago activo** para crearlo con la configuración recomendada.
+
+Si prefieres definir cada opción, selecciona **Prefiero configurarlo yo**. Si cerraste la ventana con **Ahora no**, puedes volver a abrirla desde **Sin medio de pago · Crear en 1 clic**, debajo del nombre de la credencial.
+
+![Ventana Felicitaciones, con el botón Crear medio de pago activo resaltado](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/12580780184f0994dbb6d6feb8ca593f1ecf53ef3dd.png)
+
+Aparece **¡Listo! Payway ya está activo**. Selecciona **Revisar** para comprobar que la configuración sea la que necesitas.
+
+![Ventana ¡Listo! Payway ya está activo, con las opciones Revisar, Cerrar e Ir a medios de pago](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/28756069008e40037f18ce371b76b1f3896b6ebe973.png)
+
+**6. Configura las cuotas (opcional)**
+
+De forma predeterminada, se cobra en 1 pago sin interés. Si quieres ofrecer cuotas, presiona **Acciones** > **Cuotas** > **Añadir cuota** en la credencial, completa estos datos y presiona **Guardar**:
+
+- **Tipo de tarjeta:** una marca o **TODAS**. Si configuras una marca en particular, tiene prioridad sobre **TODAS**.
+- **Cuotas:** la cantidad de cuotas.
+- **Coeficiente:** el recargo total sobre el precio. 1.0000 es sin interés. Con 1.2000, una reserva de $ 100.000 se cobra $ 120.000 en total.
+
+![Ventana Añadir nueva cuota, con el tipo de tarjeta, las cuotas y el coeficiente](https://files-public-web.s3.us-west-2.amazonaws.com/1978/company/library/user/5391762942fcf5f2ecc91084fc1a062510c4d4962a.png)
+
+Las cuotas deben coincidir con las que tienes habilitadas en Payway: consulta sus [planes y coeficientes](https://ayuda.payway.com.ar/cobros/cuotas/planes-payway). El huésped las ve cuando busca en pesos argentinos y paga con una tarjeta emitida en Argentina.
+
+Cada medio de pago puede ofrecer todas las cuotas, solo 1 pago o las que elijas: [¿Cómo configurar un medio de pago con tarjeta?](https://ayuda.pxsol.com/configuracioninicial/como_configurar_un_medio_de_pago_con_tarjeta)
+
+## Ten en cuenta
+
+- **Moneda:** Payway siempre cobra en pesos argentinos. Si la reserva está en otra moneda, se convierte con el tipo de cambio que configuraste en **Cambio de moneda**.
+- **Importe mínimo:** $ 100 por cobro.
+- **Tarjetas:** cada marca debe estar habilitada en tu sitio de Payway. Si una marca se rechaza siempre, pide a Payway que la active.
+- **Pago rechazado:** la reserva ingresa con el saldo pendiente y ocupa disponibilidad. Pide otro medio de pago al huésped o cancélala según tus políticas.
+- **Editar o borrar:** lo haces desde **Acciones** en la credencial. Para borrarla, primero desvincúlala de sus medios de pago.
+- **Devoluciones:** se hacen desde la reserva, sin entrar a Payway: [¿Cómo efectuar una devolución parcial o total?](https://ayuda.pxsol.com/integraciones/payway_como_efectuar_una_devolucion_parcial_o_total)
 
 <Tip>
-Antes de avanzar es importante que hayas leído la siguiente información:
-<a href="https://ayuda.pxsol.com/es/integracion-con-payway-consideraciones-a-tener-en-cuenta" target="_blank" rel="noopener">Integración con Payway: Consideraciones a tener en cuenta</a>
+  ¡Listo! Payway ya está disponible para cobrar. Continúa con [¿Cómo cobro una reserva desde el PMS?](https://ayuda.pxsol.com/motordereservasv10/como_cobro_una_reserva_desde_el_pms) y [¿Cómo crear un link de pago?](https://ayuda.pxsol.com/motordereservasv10/como_crear_un_link_de_pago)
 </Tip>
-
-Para llevar a cabo la configuración de la integración con Payway, siga los pasos a continuación:
-
-<Steps>
-<Step title="Ingresar a la aplicación Integraciones">
-  Ingresa a la aplicación "Integraciones".
-</Step>
-
-<Step title="Ubicar e instalar Payway">
-  Ubica la tarjeta correspondiente a Payway y haz clic en “Instalar”.
-  <Frame>
-    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/undefined-Nov-18-2025-03-20-26-5719-PM.png" alt="Instalación de Payway" />
-  </Frame>
-  Se abrirá una ventana lateral desde la cual podrás vincular las credenciales deseadas.
-
-  <Info>
-  En caso de que ya existan credenciales configuradas, se mostrará una tabla con las existentes. Es posible añadir múltiples credenciales por empresa.
-  </Info>
-
-  <Frame>
-    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/undefined-Nov-18-2025-03-20-25-9618-PM.png" alt="Ventana lateral sin credenciales" />
-  </Frame>
-  <Frame>
-    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/undefined-Nov-18-2025-03-20-25-6084-PM.png" alt="Ventana lateral con credenciales" />
-  </Frame>
-</Step>
-
-<Step title="Añadir credencial">
-  Haz clic en "Añadir credencial".
-  <Frame>
-    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/undefined-Nov-18-2025-03-20-26-3257-PM.png" alt="Botón añadir credencial" />
-  </Frame>
-  Se abrirá una ventana lateral a la derecha, donde deberás completar los siguientes campos:
-  
-  <ParamField path="Punto de venta" type="select">
-  Selecciona el punto de venta bajo el cual se está creando la credencial.
-  </ParamField>
-  
-  <ParamField path="Nombre de la credencial" type="string" required>
-  Identificador que te permitirá reconocerla al momento de configurarla en el medio de pago, especialmente si trabajas con varias credenciales.
-  </ParamField>
-  
-  <ParamField path="API Key Publica" type="string" required>
-  Token proporcionado por Payway.
-  </ParamField>
-  
-  <ParamField path="API Key Privada" type="string" required>
-  Token proporcionado por Payway.
-  </ParamField>
-  
-  Una vez completados los campos, confirma la acción haciendo clic en el botón “Añadir”.
-  <Frame>
-    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/undefined-Nov-18-2025-03-20-23-4839-PM.png" alt="Ventana añadir credencial" />
-  </Frame>
-  Se visualizará luego de la siguiente manera:
-  <Frame>
-    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/undefined-Nov-18-2025-03-20-28-1885-PM.png" alt="Credencial añadida" />
-  </Frame>
-</Step>
-
-<Step title="Validar credencial">
-  Antes de avanzar con la configuración del medio de pago, es importante validar la credencial. Para ello, sigue estos pasos:
-  
-  1.  Una vez guardada la credencial, dirígete a **ACCIONES > Validar credencial**.
-  2.  Para completar la validación, deberás utilizar los datos de una **tarjeta real**. Se realizará un cobro y, de manera inmediata, una devolución del mismo monto.
-  
-  <Warning>
-  Si la validación se procesa correctamente, la credencial quedará habilitada para continuar con la configuración. En caso contrario, verifica si las credenciales fueron configuradas correctamente. Si persiste el inconveniente, puedes contactar a equipo@pxsol.com para revisarlo.
-  </Warning>
-  
-  <Frame>
-    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/undefined-Nov-18-2025-03-20-24-1059-PM.png" alt="Validación de credencial" />
-  </Frame>
-  
-  Una vez validada la credencial, se visualizará de la siguiente manera. Además, la opción “Validar credencial” ya no estará disponible en el menú de Acciones.
-  <Frame>
-    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/undefined-Nov-18-2025-03-20-27-4418-PM.png" alt="Credencial validada" />
-  </Frame>
-</Step>
-
-<Step title="Crear medio de pago">
-  Dirígete a la aplicación “Medios de Pago” y crea un nuevo medio con la categoría Payway.
-  <a href="https://docs.google.com/document/d/1uxVrkYyLEyWtkxygGFls200Q2ZgJTdLRqU0Ca5Fnths/edit?tab=t.no96bc71pot3#bookmark=kix.mxyssok87z29">¿Cómo crear el medio de pago para Payway?</a>
-  <Frame>
-    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/undefined-Nov-18-2025-03-20-23-8316-PM.png" alt="Creación de medio de pago" />
-  </Frame>
-</Step>
-</Steps>
-
-<Info>
-Si en algún momento necesitas modificar la credencial, eliminarla o configurar cuotas, puedes consultar la siguiente guía:
-<a href="https://ayuda.pxsol.com/es/payway-gestion-de-credenciales-de-pasarelas-de-pago" target="_blank" rel="noopener">Payway: Gestión de Credenciales de Pasarelas de Pago</a>
-</Info>
