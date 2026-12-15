@@ -25,33 +25,51 @@ description: En esta guía explicaremos cómo firmar un movimiento dentro de Caj
 </Step>
 
 <Step title="Identificar el movimiento a firmar">
-  Dentro de la Caja Diaria, localiza el movimiento específico que deseas firmar.
+  Dentro de la Caja Diaria, localiza el movimiento específico que deseas firmar. Debe estar vigente y sin firma.
 
   <Frame caption="Movimientos disponibles en Caja Diaria">
   <img alt="Identificar movimiento" src="https://ayuda.pxsol.com/hs-fs/hubfs/PMS/Caja%20diaria/C%C3%B3mo%20anular%20un%20un%20movimiento%20dentro%20de%20caja%20diaria/1.png?width=512&amp;name=1.png" width="566" />
   </Frame>
 </Step>
 
-<Step title="Ingresar tu PIN personal">
-  Introduce tu PIN personal en el campo designado a la derecha del movimiento.
+<Step title="Selecciona Firmar">
+  En la fila del movimiento, abre **Acciones** y selecciona **Firmar**.
+</Step>
 
+<Step title="Ingresa tu PIN personal">
+  En la ventana que se abre, introduce tu PIN personal.
+
+  <Note>
+    La captura corresponde a la vista anterior, donde el PIN se ingresaba en el campo de la derecha del movimiento.
+  </Note>
   <Frame>
   <img alt="Ingresar PIN" src="https://ayuda.pxsol.com/hs-fs/hubfs/PMS/Caja%20diaria/C%C3%B3mo%20anular%20un%20un%20movimiento%20dentro%20de%20caja%20diaria/2.png?width=688&amp;name=2.png" width="688" />
   </Frame>
 
-  <Note>Solo los usuarios administradores disponen de PIN o firma virtual para realizar esta acción.</Note>
+  <Note>
+    Tu usuario necesita un PIN o firma virtual habilitado y el permiso para firmar pagos. El rol administrador por sí solo no garantiza este permiso.
+  </Note>
 </Step>
 
-<Step title="Firmar el movimiento">
-  Después de ingresar tu PIN, haz clic en el botón "Firmar" que se encuentra a la derecha.
+<Warning>
+  La firma registra el control del movimiento y no se puede eliminar. Un movimiento firmado no se puede anular directamente desde Caja Diaria. Si detectas un error, detente antes de firmar y revisa el movimiento con la persona responsable de la administración de la caja.
+</Warning>
+
+<Step title="Confirma la firma">
+  Revisa el concepto, importe, moneda y reserva. Luego confirma con **Firmar**.
+
+  <Note>
+    La captura corresponde a la vista anterior y muestra el botón **Firmar** a la derecha del movimiento.
+  </Note>
 
   <Frame>
   <img alt="Botón Firmar" src="https://cdn2.hubspot.net/hubfs/7398646/PMS/Caja%20diaria/C%C3%B3mo%20firmar%20un%20movimiento%20dentro%20de%20caja%20diaria/1.png" width="688" />
   </Frame>
+
 </Step>
 
 <Step title="Verificar la firma">
-  Verás reflejado el usuario que ha firmado el movimiento. Esta firma no puede ser eliminada.
+  Verás reflejado el usuario que ha firmado el movimiento. Esta firma no puede ser eliminada y la acción **Anular pago** ya no estará disponible para ese movimiento.
 
   <Frame>
   <img alt="Usuario firmante reflejado" src="https://cdn2.hubspot.net/hubfs/7398646/PMS/Caja%20diaria/C%C3%B3mo%20firmar%20un%20movimiento%20dentro%20de%20caja%20diaria/2.png" width="688" />
@@ -60,3 +78,7 @@ description: En esta guía explicaremos cómo firmar un movimiento dentro de Caj
   <Check>Movimiento firmado exitosamente.</Check>
 </Step>
 </Steps>
+
+## Si no aparece la opción Firmar
+
+Comprueba que el movimiento esté vigente y sin firma. Si sigue sin aparecer, un administrador debe revisar que tu usuario tenga permiso para firmar pagos y verificar que tengas un PIN o firma virtual activo. El permiso **Firma de anulaciones** es independiente y no habilita la firma de pagos.

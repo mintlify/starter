@@ -27,7 +27,7 @@ description: "En esta guía explicaremos cómo registrar un ingreso de efectivo,
   </Step>
 
   <Step title="Iniciar un nuevo ingreso">
-    Accede al ícono de **Acciones** y selecciona la opción **Ingreso**.
+    En el menú general **Acciones** de Caja Diaria, selecciona la opción **Ingreso**.
 
     <Frame>
       <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/image-png-Jun-14-2024-04-38-29-4281-PM.png" alt="Opciones de Acciones con 'Ingreso' seleccionado" />
@@ -87,11 +87,17 @@ description: "En esta guía explicaremos cómo registrar un ingreso de efectivo,
       <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/image-png-Jun-14-2024-04-41-32-1403-PM.png" alt="Submenú de Acciones" />
     </Frame>
 
-    - **Anular el movimiento:** Requiere la colocación previa de tu PIN o firma virtual, seguida de un clic en el ícono correspondiente.
-    - **Firmar el movimiento:** Similar a anular, requiere tu PIN o firma virtual antes de hacer clic en el ícono.
-    - **Facturar dicho movimiento.**
+    - **Anular pago.** En la vista actual, esta opción abre la ventana **Anular movimiento**, donde ingresas tu PIN personal y confirmas con **Anular**. Requiere un PIN o firma virtual habilitado y el permiso específico **Firma de anulaciones**.
+    - **Firmar.** Requiere un PIN o firma virtual habilitado y el permiso para firmar pagos.
+    - **Facturar.** Cuando corresponde, crea un comprobante en borrador si el ingreso todavía no tiene uno. Puede utilizarse aunque el movimiento esté firmado, siempre que no tenga un comprobante existente. Si ya existe un comprobante, usa **Continuar comprobante** o **Ver comprobante** y revisa su estado antes de crear otro.
 
-    <Warning>Solo los usuarios con rol de administrador podrán anular o firmar movimientos.</Warning>
+    <Warning>
+      Revisa el concepto, importe y reserva antes de seleccionar **Firmar**. Cuando un movimiento queda firmado, no se puede anular directamente desde Caja Diaria. Cada acción requiere un permiso específico, incluso para administradores.
+    </Warning>
+
+    <Note>
+      Los nombres pueden variar entre la vista actual y la anterior. Para **Firmar** o **Anular pago**, verifica que el movimiento siga vigente y sin firma, y que tu usuario tenga habilitado el permiso de esa acción. Un ingreso firmado puede facturarse si cumple los demás requisitos. Regenerar el PIN no cambia los permisos.
+    </Note>
 
   </Step>
 </Steps>

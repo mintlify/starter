@@ -22,40 +22,49 @@ Para anular un movimiento dentro de la caja diaria, sigue estos pasos:
 </Step>
 
 <Step title="Identifica el movimiento a anular">
-  Dentro de la vista de Caja Diaria, localiza el movimiento específico que deseas anular.
+  Dentro de la vista de Caja Diaria, localiza el movimiento específico que deseas anular. Para anularlo, debe estar vigente y sin firma.
   <Frame>
     <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/image-png-May-22-2024-10-03-04-6382-PM.png" alt="Movimientos en Caja Diaria" />
   </Frame>
+  <Warning>
+    Si el movimiento ya aparece firmado o anulado, no continúes con esta guía. Si aparece cerrado, revisa el cierre en su informe y no actúes por esta vía. No registres otro ingreso o egreso para compensarlo sin revisar primero el movimiento y los comprobantes relacionados.
+  </Warning>
 </Step>
 
-<Step title="Introduce tu PIN personal">
-  En el campo "Control" (a la derecha del movimiento), introduce tu PIN personal.
-  <Frame>
-    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/image-png-May-22-2024-10-03-41-3746-PM.png" alt="Campo de Control para PIN" />
-  </Frame>
+<Step title="Selecciona Anular pago">
+  En la vista actual, abre **Acciones** en la fila del movimiento y selecciona **Anular pago**. **Anular movimiento** es el título de la ventana que se abre, no una segunda opción del menú.
   <Note>
-    Solo los usuarios administradores tienen PIN o firma virtual para realizar esta acción. Si no tienes un PIN configurado, sigue los pasos de la guía: <a href="https://ayuda.pxsol.com/es/como-generar-un-pin-para-un-usuario" target="_blank" rel="noopener">¿Cómo generar un PIN para un Usuario?</a>
+    Las capturas siguientes corresponden a la vista anterior. En esa versión, primero se ingresaba el PIN en el campo **Control** de la fila y después se elegía **Anular Pago** desde **Acciones**.
   </Note>
-</Step>
-
-<Step title="Selecciona Anular Pago">
-  Después de ingresar tu PIN, haz clic en **Acciones** y luego selecciona **Anular Pago**.
   <Frame>
     <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/image-png-May-22-2024-10-05-45-0658-PM.png" alt="Seleccionar Anular Pago" />
   </Frame>
 </Step>
 
-<Step title="Confirma la acción">
-  Aparecerá una ventana para que confirmes la anulación del pago. Confirma la acción.
+<Step title="Ingresa tu PIN y confirma">
+  En la ventana **Anular movimiento**, ingresa tu PIN personal, revisa nuevamente el movimiento y confirma con **Anular**. La acción no se puede deshacer y no crea un contramovimiento.
+  <Note>
+    La captura corresponde a la vista anterior y muestra el campo **Control** a la derecha del movimiento. En la vista actual, el PIN se solicita después de seleccionar **Anular pago**.
+  </Note>
+  <Note>
+    Tu usuario necesita un PIN o firma virtual habilitado y el permiso **Firma de anulaciones**. Si no tienes un PIN configurado, consulta la guía <a href="https://ayuda.pxsol.com/configuraci%C3%B3n_inicial/como_generar_un_pin_para_un_usuario" target="_blank" rel="noopener">¿Cómo generar un PIN para un Usuario?</a>. Regenerar el PIN no otorga el permiso de anulación.
+  </Note>
   <Frame>
-    <img src="https://f.hubspotusercontent40.net/hubfs/7398646/image-png-Sep-18-2020-12-58-47-62-PM.png" alt="Confirmación de Anulación" />
+    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/image-png-May-22-2024-10-03-41-3746-PM.png" alt="Campo de Control para PIN en la vista anterior" />
   </Frame>
 </Step>
 
 <Step title="Verifica el movimiento anulado">
-  El movimiento anulado se reflejará en la Caja Diaria; aparecerá en gris claro, indicando que ya no está disponible.
+  Busca el estado **Anulado** en la columna **Control**. Ese estado confirma la anulación. No uses el color como único indicador.
   <Frame>
-    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/image-png-May-22-2024-10-06-34-6155-PM.png" alt="Movimiento Anulado en Gris" />
+    <img src="https://7398646.fs1.hubspotusercontent-na1.net/hubfs/7398646/image-png-May-22-2024-10-06-34-6155-PM.png" alt="Movimiento con estado Anulado en Control" />
   </Frame>
 </Step>
 </Steps>
+
+## Si no aparece la opción o el PIN es rechazado
+
+- **No aparece Anular pago.** Comprueba que el movimiento esté vigente y sin firma. Consulta a un administrador para que revise el permiso **Firma de anulaciones** y la opción **Restringir anulación de pagos** y decida según la política del establecimiento. No se debe habilitar ni quitar una restricción por defecto.
+- **PIN desactivado o incorrecto.** Usa tu PIN personal. Regenerarlo solo corrige el PIN y no modifica los permisos.
+- **El movimiento ya está firmado, cerrado o anulado.** Si aparece cerrado, revisa el cierre en su informe y no actúes por esta vía. No continúes con la anulación ni cargues un movimiento opuesto para compensarlo. Consulta a la persona responsable de la administración de la caja.
+- **Hay un comprobante relacionado.** No emitas otro comprobante para corregirlo sin revisar primero el registro existente.
